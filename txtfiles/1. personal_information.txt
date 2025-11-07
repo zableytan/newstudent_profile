@@ -1,0 +1,36 @@
+I. PERSONAL INFORMATION
+
+Name (Last, First, Middle):
+
+Student ID Number:
+
+Date of Birth (MM/DD/YYYY):
+
+Age:
+
+Sex: Male, Female, and Prefer not to say
+
+Citizenship:
+- Filipino
+- American
+- Indian
+- Pakistani
+- Nepali
+- Japanese
+- Singaporean
+- Indonesian
+- Korean
+- Others. _____________
+
+
+Religion:
+- Roman Catholic, Christian, Hindu, others. _____________
+
+
+Contact Number:
+
+School E-mail Address:
+
+Address in the City:
+
+Permanent Address:
